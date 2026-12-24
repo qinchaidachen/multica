@@ -44,10 +44,10 @@ const (
 	// Member-private: delivered only to an authorized issue owner (creator or
 	// requester who can read the issue) when an issue task completes cleanly.
 	// Keeps workspace-wide task:completed free of user ownership metadata.
-	EventTaskOwnerCompleted        = "task:owner_completed"
-	EventTaskFailed                = "task:failed"    // running → failed
-	EventTaskMessage               = "task:message"
-	EventTaskCancelled             = "task:cancelled" // * → cancelled
+	EventTaskOwnerCompleted = "task:owner_completed"
+	EventTaskFailed         = "task:failed" // running → failed
+	EventTaskMessage        = "task:message"
+	EventTaskCancelled      = "task:cancelled" // * → cancelled
 
 	// Inbox events
 	EventInboxNew           = "inbox:new"
@@ -90,6 +90,13 @@ const (
 	EventSkillCreated = "skill:created"
 	EventSkillUpdated = "skill:updated"
 	EventSkillDeleted = "skill:deleted"
+
+	// Skill group events
+	EventSkillGroupCreated   = "skill_group:created"
+	EventSkillGroupUpdated   = "skill_group:updated"
+	EventSkillGroupDeleted   = "skill_group:deleted"
+	EventSkillGroupReordered = "skill_group:reordered"
+	EventSkillGroupAssigned  = "skill_group:assigned"
 
 	// Chat events
 	EventChatMessage = "chat:message"
